@@ -1,0 +1,1029 @@
+{
+  "read_at": "2026-12-05T20:12:12.550Z",
+  "node": "https://devnode.telegraphprotocol.com",
+  "registrations": 814,
+  "held": [
+    [
+      "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+      6
+    ],
+    [
+      "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e",
+      1
+    ]
+  ],
+  "rows": [
+    {
+      "intent": "CRYPTO_PRICE",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 7,
+        "registration": 146,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CURRENCY_EXCHANGE",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 7,
+        "registration": 147,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "FX_NOW",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 8,
+        "registration": 148,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SSL_VERIFICATION",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 7,
+        "registration": 145,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "STOCK_PRICE",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 7,
+        "registration": 149,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TEXT_SUMMARIZATION",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 12,
+        "registration": 802,
+        "author": "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "WEATHER_CHECK",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 8,
+        "registration": 150,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "ACADEMIC_SEARCH",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "AIR_QUALITY_INDEX",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "AI_TEXT_DETECTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "API_HEALTH_CHECK",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "ASSET_RESERVE_ATTESTATION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "B2B_IDENTITY_ENRICHMENT",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CHATBOT_CONVERSATION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CHAT_COMPLETION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CODE_GENERATION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CODE_PATCH_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CODE_REVIEW",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CONTENT_EXTRACTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CONTENT_MODERATION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CONTRACT_OBLIGATION_AUDIT",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CORPORATE_REGISTRY_LOOKUP",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CROSS_CHAIN_STATE_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CRYPTO_TRANSFER_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CRYPTO_YIELD_RATE",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CUSTOMER_TICKET_RESOLUTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CVE_LOOKUP",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "DATACENTER_TELEMETRY_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "DNS_RECORD_LOOKUP",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "DOCUMENT_AUTHENTICITY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "EMAIL_SECURITY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "EVENT_OUTCOME_RESOLUTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+      "champion": null,
+      "live": {
+        "scored": 43,
+        "nonzero": 30,
+        "best": 0.9964
+      }
+    },
+    {
+      "intent": "FACT_CHECK",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "FINANCIAL_DATA",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "FRAUD_RISK",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "GAME_RESULT",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "GAS_PRICE",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "GENERIC",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "GRAMMAR_SPELL_CHECK",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "GRID_POWER_PRICE",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "IMAGE_CAPTIONING",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "INVOICE_LEDGER_RECONCILE",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "IP_GEOLOCATION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "KEYWORD_EXTRACTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "LANGUAGE_TRANSLATION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "LIQUIDITY_DEPTH_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "LIVE_PORT_CONGESTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "LIVE_SHELF_PRICE",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "LLM_OUTPUT_EVALUATION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "LOAN_INTEREST_RATE_QUOTE",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "MACRO_ECONOMIC_INDICATOR",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "MALWARE_DETECTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "MEDIA_FORENSIC_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "MINING_HASHPRICE_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "NEWS_HEADLINES",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "NEWS_SEARCH",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "ONCHAIN_METRIC_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "ONCHAIN_TX_LOOKUP",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "OPTIMAL_EXECUTION_ROUTE",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "PACKAGE_STATUS",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "PAYMENT_METHOD_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "PLAGIARISM_DETECTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "PORT_SCAN_AUDIT",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "PRODUCT_AUTHENTICITY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "PURCHASE_ORDER_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "QUESTION_ANSWERING",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "REGRESSION_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "REGULATORY_FILING_MONITOR",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "RESEARCH_QUERY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "RESEARCH_SYNTHESIS",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "ROUTE_ETA",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SANCTIONS_SCREENING_MATCH",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SATELLITE_IMAGERY_ANALYSIS",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SECURITY_REVIEW",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SENSOR_TELEMETRY_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SENTIMENT_ANALYSIS",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SERVER_UPTIME_MONITOR",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SHIPMENT_DELAY_RISK",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SLA_COMPLIANCE",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SMART_CONTRACT_AUDIT",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SOCIAL_BOT_DETECTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SPORTS_SCORE",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "STORM_ALERT",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TASK_EXECUTION_QUALITY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TEXT_CLASSIFICATION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "THREAT_INTELLIGENCE",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "THREAT_IP_REPUTATION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TOKEN_HOLDER_COUNT",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TOKEN_TOTAL_SUPPLY_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TRANSACTION_RISK",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TRAVEL_DISRUPTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TVL_LOOKUP",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TWITTER_SEARCH",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "URL_SAFE",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "URL_SCAN",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "VALIDATOR_PERFORMANCE_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "VENDOR_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "VENDOR_VERIFY_GENERAL",
+      "champion": null,
+      "live": {
+        "scored": 22,
+        "nonzero": 15,
+        "best": 0.9943
+      }
+    },
+    {
+      "intent": "VESSEL_TELEMETRY_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "VULNERABILITY_TRIAGE",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "WALLET_BALANCE_CHECK",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "WAREHOUSE_INVENTORY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "WASH_TRADING_DETECTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "WEATHER_FORECAST",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "WEATHER_FORECAST_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "WEB_SEARCH",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    }
+  ]
+}
