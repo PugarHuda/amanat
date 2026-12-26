@@ -1,0 +1,1938 @@
+{
+  "read_at": "2026-12-26T05:19:25.205Z",
+  "node": "https://devnode.telegraphprotocol.com",
+  "registrations": 2151,
+  "held": [
+    [
+      "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287",
+      64
+    ],
+    [
+      "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53",
+      22
+    ],
+    [
+      "0xc82e3a196d25841eab45fff5ce2a64f5d986370d",
+      7
+    ],
+    [
+      "0x4cdee4ce5a3fe761cf2b9bdffaf650476557b95b",
+      1
+    ],
+    [
+      "0x5eff20c89f0d7abe9a59295be18cdc9ba3f03a50",
+      1
+    ],
+    [
+      "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e",
+      1
+    ]
+  ],
+  "rows": [
+    {
+      "intent": "URL_SCAN",
+      "champion": {
+        "eval": 0.5925926,
+        "bar": null,
+        "barAt": null,
+        "attempts": 11,
+        "registration": 1110,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "ROUTE_ETA",
+      "champion": {
+        "eval": 0.6551724,
+        "bar": null,
+        "barAt": null,
+        "attempts": 29,
+        "registration": 1102,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "MINING_HASHPRICE_VERIFY",
+      "champion": {
+        "eval": 0.6666667,
+        "bar": null,
+        "barAt": null,
+        "attempts": 22,
+        "registration": 1020,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "VULNERABILITY_TRIAGE",
+      "champion": {
+        "eval": 0.6666667,
+        "bar": null,
+        "barAt": null,
+        "attempts": 41,
+        "registration": 1439,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "PLAGIARISM_DETECTION",
+      "champion": {
+        "eval": 0.68,
+        "bar": null,
+        "barAt": null,
+        "attempts": 16,
+        "registration": 1476,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CODE_PATCH_VERIFY",
+      "champion": {
+        "eval": 0.6923077,
+        "bar": null,
+        "barAt": null,
+        "attempts": 42,
+        "registration": 1557,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "INVOICE_LEDGER_RECONCILE",
+      "champion": {
+        "eval": 0.71428573,
+        "bar": null,
+        "barAt": null,
+        "attempts": 29,
+        "registration": 1442,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SECURITY_REVIEW",
+      "champion": {
+        "eval": 0.71428573,
+        "bar": null,
+        "barAt": null,
+        "attempts": 32,
+        "registration": 1059,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "MEDIA_FORENSIC_VERIFY",
+      "champion": {
+        "eval": 0.72,
+        "bar": null,
+        "barAt": null,
+        "attempts": 21,
+        "registration": 1486,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CODE_GENERATION",
+      "champion": {
+        "eval": 0.72727275,
+        "bar": null,
+        "barAt": null,
+        "attempts": 20,
+        "registration": 1552,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SATELLITE_IMAGERY_ANALYSIS",
+      "champion": {
+        "eval": 0.73913044,
+        "bar": null,
+        "barAt": null,
+        "attempts": 25,
+        "registration": 1730,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "LOAN_INTEREST_RATE_QUOTE",
+      "champion": {
+        "eval": 0.75,
+        "bar": null,
+        "barAt": null,
+        "attempts": 19,
+        "registration": 1044,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "ONCHAIN_METRIC_VERIFY",
+      "champion": {
+        "eval": 0.76,
+        "bar": null,
+        "barAt": null,
+        "attempts": 18,
+        "registration": 1012,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "GAME_RESULT",
+      "champion": {
+        "eval": 0.76666665,
+        "bar": null,
+        "barAt": null,
+        "attempts": 20,
+        "registration": 1200,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "LIQUIDITY_DEPTH_VERIFY",
+      "champion": {
+        "eval": 0.76666665,
+        "bar": null,
+        "barAt": null,
+        "attempts": 25,
+        "registration": 948,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TOKEN_TOTAL_SUPPLY_VERIFY",
+      "champion": {
+        "eval": 0.76666665,
+        "bar": null,
+        "barAt": null,
+        "attempts": 18,
+        "registration": 1070,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CRYPTO_TRANSFER_VERIFY",
+      "champion": {
+        "eval": 0.7777778,
+        "bar": null,
+        "barAt": null,
+        "attempts": 21,
+        "registration": 1543,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "DNS_RECORD_LOOKUP",
+      "champion": {
+        "eval": 0.7916667,
+        "bar": null,
+        "barAt": null,
+        "attempts": 20,
+        "registration": 1023,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SOCIAL_BOT_DETECTION",
+      "champion": {
+        "eval": 0.7916667,
+        "bar": null,
+        "barAt": null,
+        "attempts": 27,
+        "registration": 1021,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "AIR_QUALITY_INDEX",
+      "champion": {
+        "eval": 0.8,
+        "bar": null,
+        "barAt": null,
+        "attempts": 25,
+        "registration": 1133,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "WEATHER_FORECAST",
+      "champion": {
+        "eval": 0.8,
+        "bar": null,
+        "barAt": null,
+        "attempts": 16,
+        "registration": 980,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "VALIDATOR_PERFORMANCE_VERIFY",
+      "champion": {
+        "eval": 0.8076923,
+        "bar": null,
+        "barAt": null,
+        "attempts": 13,
+        "registration": 1089,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "WAREHOUSE_INVENTORY",
+      "champion": {
+        "eval": 0.8095238,
+        "bar": null,
+        "barAt": null,
+        "attempts": 20,
+        "registration": 1484,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "DOCUMENT_AUTHENTICITY",
+      "champion": {
+        "eval": 0.8148148,
+        "bar": null,
+        "barAt": null,
+        "attempts": 32,
+        "registration": 1528,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "IMAGE_CAPTIONING",
+      "champion": {
+        "eval": 0.8148148,
+        "bar": null,
+        "barAt": null,
+        "attempts": 9,
+        "registration": 1825,
+        "author": "0x4cdee4ce5a3fe761cf2b9bdffaf650476557b95b"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CORPORATE_REGISTRY_LOOKUP",
+      "champion": {
+        "eval": 0.8333333,
+        "bar": null,
+        "barAt": null,
+        "attempts": 23,
+        "registration": 1434,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "RESEARCH_QUERY",
+      "champion": {
+        "eval": 0.8333333,
+        "bar": null,
+        "barAt": null,
+        "attempts": 21,
+        "registration": 1478,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "STORM_ALERT",
+      "champion": {
+        "eval": 0.8333333,
+        "bar": null,
+        "barAt": null,
+        "attempts": 19,
+        "registration": 1010,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "VENDOR_VERIFY",
+      "champion": {
+        "eval": 0.8333333,
+        "bar": null,
+        "barAt": null,
+        "attempts": 27,
+        "registration": 1432,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "WEB_SEARCH",
+      "champion": {
+        "eval": 0.8333333,
+        "bar": null,
+        "barAt": null,
+        "attempts": 12,
+        "registration": 964,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TWITTER_SEARCH",
+      "champion": {
+        "eval": 0.84,
+        "bar": null,
+        "barAt": null,
+        "attempts": 34,
+        "registration": 1646,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "WALLET_BALANCE_CHECK",
+      "champion": {
+        "eval": 0.84,
+        "bar": null,
+        "barAt": null,
+        "attempts": 11,
+        "registration": 965,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TVL_LOOKUP",
+      "champion": {
+        "eval": 0.85,
+        "bar": null,
+        "barAt": null,
+        "attempts": 13,
+        "registration": 1014,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "ACADEMIC_SEARCH",
+      "champion": {
+        "eval": 0.85714287,
+        "bar": null,
+        "barAt": null,
+        "attempts": 17,
+        "registration": 1197,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "EMAIL_SECURITY",
+      "champion": {
+        "eval": 0.85714287,
+        "bar": null,
+        "barAt": null,
+        "attempts": 30,
+        "registration": 947,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "ASSET_RESERVE_ATTESTATION",
+      "champion": {
+        "eval": 0.8666667,
+        "bar": null,
+        "barAt": null,
+        "attempts": 12,
+        "registration": 1446,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CONTRACT_OBLIGATION_AUDIT",
+      "champion": {
+        "eval": 0.8666667,
+        "bar": null,
+        "barAt": null,
+        "attempts": 46,
+        "registration": 1798,
+        "author": "0xc82e3a196d25841eab45fff5ce2a64f5d986370d"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CRYPTO_YIELD_RATE",
+      "champion": {
+        "eval": 0.8666667,
+        "bar": null,
+        "barAt": null,
+        "attempts": 15,
+        "registration": 1041,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SENSOR_TELEMETRY_VERIFY",
+      "champion": {
+        "eval": 0.8666667,
+        "bar": null,
+        "barAt": null,
+        "attempts": 15,
+        "registration": 1034,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "DELIVERY_WINDOW_VERIFY",
+      "champion": {
+        "eval": 0.8695652,
+        "bar": null,
+        "barAt": null,
+        "attempts": 3,
+        "registration": 1709,
+        "author": "0xc82e3a196d25841eab45fff5ce2a64f5d986370d"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "GRID_POWER_PRICE",
+      "champion": {
+        "eval": 0.8695652,
+        "bar": null,
+        "barAt": null,
+        "attempts": 14,
+        "registration": 901,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SLA_COMPLIANCE",
+      "champion": {
+        "eval": 0.8695652,
+        "bar": null,
+        "barAt": null,
+        "attempts": 17,
+        "registration": 1795,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "FRAUD_RISK",
+      "champion": {
+        "eval": 0.875,
+        "bar": null,
+        "barAt": null,
+        "attempts": 17,
+        "registration": 1062,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "GRAMMAR_SPELL_CHECK",
+      "champion": {
+        "eval": 0.875,
+        "bar": null,
+        "barAt": null,
+        "attempts": 25,
+        "registration": 1134,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SERVER_UPTIME_MONITOR",
+      "champion": {
+        "eval": 0.88461536,
+        "bar": null,
+        "barAt": null,
+        "attempts": 19,
+        "registration": 1431,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "URL_SAFE",
+      "champion": {
+        "eval": 0.8888889,
+        "bar": null,
+        "barAt": null,
+        "attempts": 24,
+        "registration": 1790,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "NEWS_HEADLINES",
+      "champion": {
+        "eval": 0.89285713,
+        "bar": null,
+        "barAt": null,
+        "attempts": 11,
+        "registration": 1556,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "NEWS_SEARCH",
+      "champion": {
+        "eval": 0.9,
+        "bar": null,
+        "barAt": null,
+        "attempts": 6,
+        "registration": 1052,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "QUESTION_ANSWERING",
+      "champion": {
+        "eval": 0.9,
+        "bar": null,
+        "barAt": null,
+        "attempts": 20,
+        "registration": 1286,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SPORTS_SCORE",
+      "champion": {
+        "eval": 0.9,
+        "bar": null,
+        "barAt": null,
+        "attempts": 20,
+        "registration": 1470,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "WASH_TRADING_DETECTION",
+      "champion": {
+        "eval": 0.9,
+        "bar": null,
+        "barAt": null,
+        "attempts": 19,
+        "registration": 981,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CHATBOT_CONVERSATION",
+      "champion": {
+        "eval": 0.9166667,
+        "bar": null,
+        "barAt": null,
+        "attempts": 13,
+        "registration": 1632,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CROSS_CHAIN_STATE_VERIFY",
+      "champion": {
+        "eval": 0.9166667,
+        "bar": null,
+        "barAt": null,
+        "attempts": 15,
+        "registration": 1022,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "DATACENTER_TELEMETRY_VERIFY",
+      "champion": {
+        "eval": 0.92,
+        "bar": null,
+        "barAt": null,
+        "attempts": 25,
+        "registration": 1898,
+        "author": "0xc82e3a196d25841eab45fff5ce2a64f5d986370d"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CONTENT_MODERATION",
+      "champion": {
+        "eval": 0.9285714,
+        "bar": null,
+        "barAt": null,
+        "attempts": 15,
+        "registration": 1738,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "LLM_OUTPUT_EVALUATION",
+      "champion": {
+        "eval": 0.9285714,
+        "bar": null,
+        "barAt": null,
+        "attempts": 16,
+        "registration": 951,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "LIVE_SHELF_PRICE",
+      "champion": {
+        "eval": 0.9310345,
+        "bar": null,
+        "barAt": null,
+        "attempts": 12,
+        "registration": 1603,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SMART_CONTRACT_AUDIT",
+      "champion": {
+        "eval": 0.9310345,
+        "bar": null,
+        "barAt": null,
+        "attempts": 19,
+        "registration": 939,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "LANGUAGE_TRANSLATION",
+      "champion": {
+        "eval": 0.93333334,
+        "bar": null,
+        "barAt": null,
+        "attempts": 25,
+        "registration": 1636,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "PRODUCT_AUTHENTICITY",
+      "champion": {
+        "eval": 0.93333334,
+        "bar": null,
+        "barAt": null,
+        "attempts": 13,
+        "registration": 1049,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SANCTIONS_SCREENING_MATCH",
+      "champion": {
+        "eval": 0.93333334,
+        "bar": null,
+        "barAt": null,
+        "attempts": 56,
+        "registration": 1982,
+        "author": "0x5eff20c89f0d7abe9a59295be18cdc9ba3f03a50"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "VESSEL_TELEMETRY_VERIFY",
+      "champion": {
+        "eval": 0.9375,
+        "bar": null,
+        "barAt": null,
+        "attempts": 16,
+        "registration": 1103,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CVE_LOOKUP",
+      "champion": {
+        "eval": 0.9444444,
+        "bar": null,
+        "barAt": null,
+        "attempts": 22,
+        "registration": 1424,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "REGRESSION_VERIFY",
+      "champion": {
+        "eval": 0.95454544,
+        "bar": null,
+        "barAt": null,
+        "attempts": 22,
+        "registration": 1429,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "MALWARE_DETECTION",
+      "champion": {
+        "eval": 0.95652175,
+        "bar": null,
+        "barAt": null,
+        "attempts": 12,
+        "registration": 1204,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "API_HEALTH_CHECK",
+      "champion": {
+        "eval": 0.9583333,
+        "bar": null,
+        "barAt": null,
+        "attempts": 17,
+        "registration": 1559,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "B2B_IDENTITY_ENRICHMENT",
+      "champion": {
+        "eval": 0.9583333,
+        "bar": null,
+        "barAt": null,
+        "attempts": 25,
+        "registration": 1804,
+        "author": "0xc82e3a196d25841eab45fff5ce2a64f5d986370d"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "PACKAGE_STATUS",
+      "champion": {
+        "eval": 0.9583333,
+        "bar": null,
+        "barAt": null,
+        "attempts": 10,
+        "registration": 1716,
+        "author": "0xc82e3a196d25841eab45fff5ce2a64f5d986370d"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SKU_IN_STOCK",
+      "champion": {
+        "eval": 0.96,
+        "bar": null,
+        "barAt": null,
+        "attempts": 6,
+        "registration": 1786,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "REGULATORY_FILING_MONITOR",
+      "champion": {
+        "eval": 0.96153843,
+        "bar": null,
+        "barAt": null,
+        "attempts": 16,
+        "registration": 1445,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "IP_GEOLOCATION",
+      "champion": {
+        "eval": 0.96428573,
+        "bar": null,
+        "barAt": null,
+        "attempts": 12,
+        "registration": 1883,
+        "author": "0xc82e3a196d25841eab45fff5ce2a64f5d986370d"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "MEDIA_AUTHENTICITY_CHECK",
+      "champion": {
+        "eval": 0.96428573,
+        "bar": null,
+        "barAt": null,
+        "attempts": 3,
+        "registration": 1949,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CODE_REVIEW",
+      "champion": {
+        "eval": 0.9655172,
+        "bar": null,
+        "barAt": null,
+        "attempts": 34,
+        "registration": 1876,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TASK_EXECUTION_QUALITY",
+      "champion": {
+        "eval": 0.9655172,
+        "bar": null,
+        "barAt": null,
+        "attempts": 15,
+        "registration": 1851,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "MACRO_ECONOMIC_INDICATOR",
+      "champion": {
+        "eval": 0.96666664,
+        "bar": null,
+        "barAt": null,
+        "attempts": 39,
+        "registration": 1585,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SENTIMENT_ANALYSIS",
+      "champion": {
+        "eval": 0.96666664,
+        "bar": null,
+        "barAt": null,
+        "attempts": 25,
+        "registration": 1298,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CONTENT_EXTRACTION",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 7,
+        "registration": 889,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CONTENT_VERIFICATION",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 6,
+        "registration": 1935,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CRYPTO_PRICE",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 7,
+        "registration": 146,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CURRENCY_EXCHANGE",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 7,
+        "registration": 147,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CUSTOMER_TICKET_RESOLUTION",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 16,
+        "registration": 1255,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "FACT_CHECK",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 27,
+        "registration": 1807,
+        "author": "0xc82e3a196d25841eab45fff5ce2a64f5d986370d"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "FX_NOW",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 11,
+        "registration": 148,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "GAS_PRICE",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 17,
+        "registration": 1611,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "KYC_BIOMETRIC_LIVENESS",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 3,
+        "registration": 1948,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "LIVE_PORT_CONGESTION",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 15,
+        "registration": 1487,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "PAYMENT_METHOD_VERIFY",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 18,
+        "registration": 1717,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "PURCHASE_ORDER_VERIFY",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 21,
+        "registration": 1480,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "RESEARCH_SYNTHESIS",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 17,
+        "registration": 1452,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SHIPMENT_DELAY_RISK",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 12,
+        "registration": 1641,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SSL_VERIFICATION",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 7,
+        "registration": 145,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "STOCK_PRICE",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 7,
+        "registration": 149,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TEXT_SUMMARIZATION",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 15,
+        "registration": 802,
+        "author": "0xdad201ef02f5c1fbb8f9e931ae9b7c1bf493a39e"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TOKEN_HOLDER_COUNT",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 14,
+        "registration": 1088,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TRANSACTION_RISK",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 12,
+        "registration": 1554,
+        "author": "0x8b224783fe5b3c52b7db0cb9b1754f8812b75287"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "WEATHER_CHECK",
+      "champion": {
+        "eval": 1,
+        "bar": null,
+        "barAt": null,
+        "attempts": 8,
+        "registration": 150,
+        "author": "0xb3fb14fecac09efbd0c74fc07d50d7ed1eef2b53"
+      },
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "AGENT_TASK",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "AI_TEXT_DETECTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CARRIER_SERVICEABILITY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CHAT_COMPLETION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CLOUD_RESOURCE_USAGE",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "COMMERCE_PURCHASE_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "CREDIT_SCORE_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "DEEPFAKE_DETECTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "EMBEDDING_GENERATION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "ENTITY_EXTRACTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "EVENT_OUTCOME_RESOLUTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+      "champion": null,
+      "live": {
+        "scored": 40,
+        "nonzero": 9,
+        "best": 0.9957
+      }
+    },
+    {
+      "intent": "FARE_RULE_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "FINANCIAL_DATA",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "FLIGHT_AVAILABILITY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "FRAUD_DETECTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "GENERIC",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "HOTEL_AVAILABILITY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "IMAGE_VERIFICATION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "KEYWORD_EXTRACTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "LANGUAGE_GENERATION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "ONCHAIN_TX_LOOKUP",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "OPTIMAL_EXECUTION_ROUTE",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "PORT_SCAN_AUDIT",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "RETURN_POLICY_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SEMANTIC_SIMILARITY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SHIP_RATE_ETA",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "SPEECH_TO_TEXT",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TASK_COMPLETION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TELEGRAPH_KNOWLEDGE",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TEXT_AUTHENTICITY_CHECK",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TEXT_CLASSIFICATION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TEXT_GENERATION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TEXT_TO_SPEECH",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "THREAT_INTELLIGENCE",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "THREAT_IP_REPUTATION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TRAVEL_DISRUPTION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "TRAVEL_TRANSIT_LOCK",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "VENDOR_VERIFY_GENERAL",
+      "champion": null,
+      "live": {
+        "scored": 26,
+        "nonzero": 7,
+        "best": 0.9999
+      }
+    },
+    {
+      "intent": "VIDEO_VERIFICATION",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    },
+    {
+      "intent": "WEATHER_FORECAST_VERIFY",
+      "champion": null,
+      "live": {
+        "scored": 0,
+        "nonzero": 0,
+        "best": null
+      }
+    }
+  ]
+}
